@@ -17,6 +17,7 @@ jobs:
         username: ${{ secrets.SONATYPE_IQ_USERNAME }}
         password: ${{ secrets.SONATYPE_IQ_PASSWORD }}
         application-id: gha-nodegoat
+        stage: release
         scan-targets: package-lock.json
         sarif-file: 'result.sarif'
         upload-sarif-file: 'true'
