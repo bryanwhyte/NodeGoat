@@ -41,4 +41,3 @@ jobs:
         sbom-version: 1.5
         sbom-format: json
         artifact-name: cylonedx-bom
-
